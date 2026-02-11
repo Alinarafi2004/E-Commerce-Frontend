@@ -1,0 +1,259 @@
+.cartitems {
+  width: 80%;
+  margin: 80px auto;
+}
+
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 20px 0;
+  color: #454545;
+}
+
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  text-align: center;
+  font-size: 15px;
+  padding: 15px 0;
+  color: #555;
+}
+
+.cartitems-format img.carticon-product-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: auto;
+}
+
+.cartitems-format img {
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  margin: auto;
+}
+
+.cartitems-quantity {
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: default;
+  font-weight: 500;
+}
+
+.cartitems hr {
+  border: none;
+  height: 1px;
+  background-color: #e2e2e2;
+  margin: 10px 0;
+}
+
+/* ---------- Cart Totals & Promo Code Section ---------- */
+
+.cartitems-down {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  gap: 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- Totals Box ---------- */
+.cartitems-total {
+  flex: 1;
+  min-width: 320px;
+  background-color: #f9f9f9;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.cartitems-total h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #222;
+  text-transform: uppercase;
+}
+
+.cartitems-total-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  color: #444;
+  font-size: 15px;
+}
+
+.cartitems-total-item h3 {
+  font-size: 18px;
+  color: #111;
+  margin: 0;
+}
+
+.cartitems-total hr {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  margin: 10px 0;
+}
+
+/* ---------- Checkout Button ---------- */
+.cartitems-total-button {
+  background-color: #ff4d30;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.cartitems-total-button:hover {
+  background-color: #e03e23;
+  transform: translateY(-2px);
+}
+
+/* ---------- Promo Code Section ---------- */
+.cartitems-promocode {
+  flex: 1;
+  min-width: 320px;
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.cartitems-promocode p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.cartitems-promobox {
+  display: flex;
+  gap: 10px;
+}
+
+.cartitems-promobox input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.cartitems-promobox input:focus {
+  border-color: #ff4d30;
+}
+
+.cartitems-promobox button {
+  padding: 10px 20px;
+  background-color: #ff4d30;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-weight: 500;
+}
+
+.cartitems-promobox button:hover {
+  background-color: #e03e23;
+  transform: translateY(-2px);
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 900px) {
+  .cartitems-down {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cartitems-total,
+  .cartitems-promocode {
+    width: 100%;
+  }
+
+  .cartitems-total-button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .cartitems {
+    width: 90%;
+    margin: auto;
+  }
+
+  .cartitems-format-main {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .cartitems-format {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .carticon-product-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .cartitems-quantity {
+    width: 45px;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  .cartitems-down {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .cartitems-total {
+    width: 100%;
+  }
+
+  .cartitems-promocode {
+    text-align: center;
+  }
+
+  .cartitems-promobox {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cartitems-promobox input {
+    width: 80%;
+    margin-bottom: 10px;
+  }
+
+  .cartitems-promobox button {
+    width: 60%;
+  }
+}
+
+
+
+
+
+

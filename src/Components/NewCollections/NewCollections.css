@@ -1,0 +1,194 @@
+ /* .newcollections {
+  width: 100%;
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.newcollections h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}  */
+
+/* .newcollections hr {
+  width: 120px;
+  height: 3px;
+  background: #000;
+  border: none;
+  margin: 0 auto 40px auto;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  align-items: stretch;
+} */ 
+
+
+
+
+
+
+
+
+.newcollections {
+  width: 70%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.newcollections h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.newcollections hr {
+  width: 100px;
+  height: 3px;
+  background: #000;
+  border: none;
+  margin: 0 auto 40px auto;
+}
+
+/* GRID for cards */
+/* .newcollections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+} */
+ .newcollections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;   /* cards ke darmiyan gap */
+  margin-top: 20px;  /* heading aur cards ke beech space */
+}
+
+/* card design */
+/* .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+} */
+ 
+.item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;   /* image, text, prices ke darmiyan gap */
+}
+
+.item img {
+  max-width: 180px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.item p {
+  margin: 10px 0 8px 0;
+  font-size: 14px;
+  color: #333;
+  /* min-height: 38px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; 
+  -webkit-box-orient: vertical; */
+   line-height: 1.4; 
+}
+
+.item-prices {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  margin-top: auto; /* prices hamesha neeche chipke rahenge */
+}
+
+.item-prices .new-price {
+  font-weight: bold;
+  color: #000;
+}
+
+.item-prices .old-price {
+  text-decoration: line-through;
+  color: gray;
+}
+
+@media(max-width: 1280px) {
+  .newcollections h1 {
+    font-size: 40px;
+  }
+
+  .newcollections hr {
+    width: 160px;
+    height: 4px;
+  }
+
+  .collections{
+    gap: 140px;
+    margin-top: 30px;
+
+  }
+}
+
+@media(max-width: 1024px) {
+  .newcollections h1 {
+    font-size: 30px;
+  }
+
+  .newcollections hr {
+    width: 120px;
+    height: 3px;
+  }
+
+  .collections {
+    width: 200px;
+  }
+  
+}
+
+
+@media(max-width: 800px) {
+  .newcollections {
+
+    gap: 6px;
+  }
+
+  .newcollections h1 {
+    font-size: 20px;
+  }
+
+  .newcollections hr {
+    width: 100px;
+  }
+
+  .collections{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  } 
+}
+
+@media(max-width: 500px) {
+  .collections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
